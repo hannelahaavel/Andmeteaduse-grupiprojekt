@@ -2,7 +2,7 @@
 
 # Predicting Estonian Civil Court Case Duration
 
-**Author:** Hannela Haavel, Eduard Pavlov, Loreen Pulk
+**Authors:** Hannela Haavel, Eduard Pavlov, Loreen Pulk
 **Course:** Introduction to Data Science
 
 ## 1. Project Overview
